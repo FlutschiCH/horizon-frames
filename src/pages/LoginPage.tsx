@@ -4,8 +4,8 @@ import { Button } from '@/components/ui/button';
 export const LoginPage = () => {
   return (
     <div className="flex flex-col items-center justify-center min-h-[calc(100vh-16rem)] p-6">
-            <div className="bg-white/5 border-white/10 backdrop-blur-md p-10 rounded-3xl max-w-md mx-auto text-center space-y-6 tracking-tighter font-bold">
-                <h1 className="text-4xl font-bold text-zinc-100 mb-4">Welcome Back!</h1>
+                        <div className="bg-emerald-950/10 border-emerald-900/20 backdrop-blur-lg p-10 rounded-3xl max-w-md mx-auto text-center space-y-6 tracking-tight font-semibold">
+                                <h1 className="text-4xl font-bold text-emerald-500 mb-4">Welcome Back!</h1>
                 <p className="text-lg text-zinc-300 leading-relaxed">Log in to access your account.</p>
         <form className="space-y-4 text-left">
           <div>
@@ -13,7 +13,7 @@ export const LoginPage = () => {
             <input
               type="email"
               id="email"
-                            className="w-full p-3 rounded-xl bg-white/5 border-white/10 text-zinc-100 placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-zinc-100"
+                                                        className="w-full p-3 rounded-xl bg-emerald-900/20 border-emerald-800/20 text-zinc-100 placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-emerald-500"
               placeholder="your.email@example.com"
             />
           </div>
@@ -22,13 +22,13 @@ export const LoginPage = () => {
             <input
               type="password"
               id="password"
-                            className="w-full p-3 rounded-xl bg-white/5 border-white/10 text-zinc-100 placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-zinc-100"
+                                                        className="w-full p-3 rounded-xl bg-emerald-900/20 border-emerald-800/20 text-zinc-100 placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-emerald-500"
               placeholder="••••••••"
             />
           </div>
           <Button type="submit" className="w-full mt-6" variant="primary">Log In</Button>
         </form>
-                <p className="text-zinc-400 text-sm mt-4">Don't have an account? <a href="/signup" className="text-zinc-100 hover:underline">Sign Up</a></p>
+                                <p className="text-zinc-400 text-sm mt-4">Don't have an account? <a href="/signup" className="text-emerald-500 hover:underline">Sign Up</a></p>
       </div>
     </div>
   );

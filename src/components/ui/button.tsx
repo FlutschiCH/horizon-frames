@@ -15,7 +15,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
 
     const variants = {
       primary:
-                "bg-zinc-100 text-zinc-950 hover:bg-zinc-200 shadow-[0_0_20px_rgba(244,244,245,0.2)]", // ACCENT for primary buttons
+                "bg-emerald-500 text-zinc-950 hover:bg-emerald-600 shadow-[0_0_20px_rgba(16,185,129,0.2)]",
       secondary:
         "bg-zinc-900 text-white border border-white/10 hover:bg-zinc-800",
       glass:

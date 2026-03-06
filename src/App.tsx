@@ -16,11 +16,13 @@ import { OrdersPage } from '@/pages/OrdersPage';
 import { ProfilePage } from '@/pages/ProfilePage';
 import { AboutPage } from '@/pages/AboutPage';
 import { ContactPage } from '@/pages/ContactPage';
+import CustomizationPage from '@/pages/CustomizationPage';
+import DiamondCollectionPage from '@/pages/DiamondCollectionPage';
 
 function App() {
   return (
     <Router>
-                <div className="min-h-screen bg-[#09090b] flex flex-col">
+                                <div className="min-h-screen bg-[#050805] flex flex-col">
         <Navbar />
         <main className="flex-grow">
           <Routes>
@@ -34,7 +36,9 @@ function App() {
             <Route path="/orders" element={<OrdersPage />} />
                                     <Route path="/profile" element={<ProfilePage />} />
             <Route path="/about" element={<AboutPage />} />
-            <Route path="/contact" element={<ContactPage />} />
+                        <Route path="/contact" element={<ContactPage />} />
+            <Route path="/customize" element={<CustomizationPage />} />
+            <Route path="/diamonds" element={<DiamondCollectionPage />} />
           </Routes>
         </main>
         <Footer />
