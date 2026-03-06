@@ -1,7 +1,7 @@
-# Project: minimal-muse-store
+# Project: aura-boutique
 
 ## Summary
-Modern, minimalist webshop for a clothing brand with clean design.
+A sleek, minimalist e-commerce platform for a clothing brand, designed for effortless shopping.
 
 ## Original Prompt
 A modern webshop for a clothing brand with a minimalist design

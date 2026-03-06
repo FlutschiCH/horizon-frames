@@ -13,14 +13,14 @@ import { ProductDetailPage } from '@/pages/ProductDetailPage';
 import { CartPage } from '@/pages/CartPage';
 import { CheckoutPage } from '@/pages/CheckoutPage';
 import { OrdersPage } from '@/pages/OrdersPage';
-// ProfilePage is not yet implemented: import { ProfilePage } from '@/pages/ProfilePage';
+import { ProfilePage } from '@/pages/ProfilePage';
 import { AboutPage } from '@/pages/AboutPage';
 import { ContactPage } from '@/pages/ContactPage';
 
 function App() {
   return (
     <Router>
-      <div className="min-h-screen bg-[#020617] flex flex-col">
+                <div className="min-h-screen bg-[#09090b] flex flex-col">
         <Navbar />
         <main className="flex-grow">
           <Routes>
@@ -32,7 +32,7 @@ function App() {
             <Route path="/cart" element={<CartPage />} />
             <Route path="/checkout" element={<CheckoutPage />} />
             <Route path="/orders" element={<OrdersPage />} />
-                        {/* ProfilePage is not yet implemented: <Route path="/profile" element={<ProfilePage />} /> */}
+                                    <Route path="/profile" element={<ProfilePage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/contact" element={<ContactPage />} />
           </Routes>

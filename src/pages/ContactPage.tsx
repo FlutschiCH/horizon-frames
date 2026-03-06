@@ -4,35 +4,35 @@ import { Button } from '@/components/ui/button';
 export const ContactPage = () => {
   return (
     <div className="flex flex-col items-center justify-center min-h-[calc(100vh-16rem)] p-6">
-      <div className="bg-sky-950/20 border border-sky-400/10 backdrop-blur-xl p-10 rounded-[2.5rem] max-w-3xl mx-auto text-center space-y-6 tracking-tight font-medium">
-        <h1 className="text-4xl font-bold text-white mb-4">Contact Us</h1>
-        <p className="text-lg text-white/80 leading-relaxed">Have questions or need assistance? Reach out to us!</p>
+            <div className="bg-white/5 border-white/10 backdrop-blur-md p-10 rounded-3xl max-w-3xl mx-auto text-center space-y-6 tracking-tighter font-bold">
+                <h1 className="text-4xl font-bold text-zinc-100 mb-4">Contact Us</h1>
+                <p className="text-lg text-zinc-300 leading-relaxed">Have questions or need assistance? Reach out to us!</p>
         
         <form className="space-y-4 mt-8 text-left">
           <div>
-            <label htmlFor="contactName" className="block text-white/70 text-sm font-medium mb-2">Your Name</label>
+                        <label htmlFor="contactName" className="block text-zinc-400 text-sm font-bold mb-2">Your Name</label>
             <input
               type="text"
               id="contactName"
-              className="w-full p-3 rounded-xl bg-sky-900/30 border border-sky-400/20 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-sky-400"
+                            className="w-full p-3 rounded-xl bg-white/5 border-white/10 text-zinc-100 placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-zinc-100"
               placeholder="John Doe"
             />
           </div>
           <div>
-            <label htmlFor="contactEmail" className="block text-white/70 text-sm font-medium mb-2">Your Email</label>
+                        <label htmlFor="contactEmail" className="block text-zinc-400 text-sm font-bold mb-2">Your Email</label>
             <input
               type="email"
               id="contactEmail"
-              className="w-full p-3 rounded-xl bg-sky-900/30 border border-sky-400/20 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-sky-400"
+                            className="w-full p-3 rounded-xl bg-white/5 border-white/10 text-zinc-100 placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-zinc-100"
               placeholder="your.email@example.com"
             />
           </div>
           <div>
-            <label htmlFor="contactMessage" className="block text-white/70 text-sm font-medium mb-2">Message</label>
+                        <label htmlFor="contactMessage" className="block text-zinc-400 text-sm font-bold mb-2">Message</label>
             <textarea
               id="contactMessage"
               rows={5}
-              className="w-full p-3 rounded-xl bg-sky-900/30 border border-sky-400/20 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-sky-400"
+                            className="w-full p-3 rounded-xl bg-white/5 border-white/10 text-zinc-100 placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-zinc-100"
               placeholder="How can we help you?"
             ></textarea>
           </div>
