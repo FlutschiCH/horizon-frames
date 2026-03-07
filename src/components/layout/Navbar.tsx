@@ -14,7 +14,7 @@ export const Navbar = () => {
             <div className="w-4 h-4 bg-black rotate-45" />
           </div>
                                         <span className="text-emerald-500 font-bold tracking-tight text-xl">
-            sovielmehr
+            my-trade-tempo
           </span>
         </div>
 
@@ -62,6 +62,12 @@ export const Navbar = () => {
                         className="text-sm font-semibold text-zinc-300 hover:text-emerald-500 transition-colors"
           >
             Profile
+          </NavLink>
+          <NavLink
+            to="/trading-tempo"
+            className="text-sm font-semibold text-zinc-300 hover:text-emerald-500 transition-colors"
+          >
+            Trading Tempo
           </NavLink>
         </div>
 

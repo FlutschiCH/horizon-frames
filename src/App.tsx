@@ -16,6 +16,7 @@ import { OrdersPage } from '@/pages/OrdersPage';
 import { ProfilePage } from '@/pages/ProfilePage';
 import { AboutPage } from '@/pages/AboutPage';
 import { ContactPage } from '@/pages/ContactPage';
+import { TradingTempoPage } from '@/pages/TradingTempoPage';
 import CustomizationPage from '@/pages/CustomizationPage';
 import DiamondCollectionPage from '@/pages/DiamondCollectionPage';
 
@@ -39,6 +40,7 @@ function App() {
                         <Route path="/contact" element={<ContactPage />} />
             <Route path="/customize" element={<CustomizationPage />} />
             <Route path="/diamonds" element={<DiamondCollectionPage />} />
+            <Route path="/trading-tempo" element={<TradingTempoPage />} />
           </Routes>
         </main>
         <Footer />
