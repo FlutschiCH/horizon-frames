@@ -1,7 +1,7 @@
-# Project: my-trade-tempo
+# Project: horizon-frames
 
 ## Summary
-An interactive TradingView tool to manage trading pace via user prompts.
+A blog platform for a travel photographer to display stunning, high-quality images.
 
 ## Original Prompt
-give me a pace for trading, with the tradingview plugin and a way users can prompt stuff
+A blog for a travel photographer showcasing high-quality images
